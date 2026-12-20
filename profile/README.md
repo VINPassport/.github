@@ -3,8 +3,7 @@
   <p><strong>A Digital Circularity Vehicle Passport built on Midnight's zero-knowledge blockchain.</strong></p>
   <p>Prove what a vehicle is. Reveal only what the asker is entitled to see.</p>
   <p>
-    <a href="https://passport.vin/"><b>Website (Live Demo)</b></a> ·
-    <a href="https://passport.vin/deck/"><b>Slide deck</b></a>
+    <a href="https://passport.vin/"><b>Website (Live Demo)</b></a>
   </p>
 </div>
 
@@ -41,14 +40,15 @@ without anyone being handed the file.
 | | |
 |---|---|
 | **[VINPassport](https://github.com/VINPassport/VINPassport)** | The passport: architecture, decisions, roadmap, and the build |
+| **[app](https://github.com/VINPassport/app)** | The app at [app.passport.vin](https://app.passport.vin/): for now a clickable demo on made-up data |
 
 ### Built on
 
 Zero-knowledge proofs on [Midnight Network](https://midnight.network). The passport contract is
 VINPassport's own work. The field panel and local transaction building use tooling from
-[ODATANO](https://github.com/ODATANO), who also sponsored the contract deployment. Every
-transaction is built, proven and signed on our side, so no private value ever leaves the process.
-Fees for the live demo are paid from our own wallet.
+[ODATANO](https://github.com/ODATANO), whose NIGHTGATE sponsor paid every fee of the mainnet
+deployment and its first full run. Every transaction is built, proven and signed on our side, so
+no private value ever leaves the process.
 
 ---
 
